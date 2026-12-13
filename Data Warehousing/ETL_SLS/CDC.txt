@@ -1,0 +1,1 @@
+For the exercise queryable change data was used. We set the variable that always the new records are input only. Dimension tables need to be updated separately and changes in the fact data's preexisting columns are also not saved. 
